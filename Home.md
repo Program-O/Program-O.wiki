@@ -7,3 +7,9 @@ The most important Program O document you will ever read. Follow this simple gui
 [Helpers](https://github.com/Program-O/Program-O/wiki/Helpers)
 
 Find a list of helpful files which you can use to speed up or enhance your chat bot development
+
+[Documentation](https://github.com/Program-O/Program-O/wiki/Program-O-Documentation)
+
+The Program O documentation is a bit rough round the edges.
+
+Why not help yourself and others by contributing to the documentation here.
