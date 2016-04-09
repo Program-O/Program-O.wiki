@@ -1,0 +1,1 @@
+![](http://blog.program-o.com/assets/images/luv_bunny_white_cropped.svg)
