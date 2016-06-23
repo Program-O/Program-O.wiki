@@ -1,10 +1,10 @@
 Welcome to the Program-O v2 wiki!
 
-[Installation Guide](https://github.com/Program-O/Program-O/wiki/Installation-Guide)
+##[Installation Guide](https://github.com/Program-O/Program-O/wiki/Installation-Guide)
 
 The most important Program O document you will ever read. Follow this simple guide to ensure your chatbot is set up correctly. Reading this document will solve 99% of all problems. Ever. 
 
-[Helpers](https://github.com/Program-O/Program-O/wiki/Helpers)
+##[Helpers](https://github.com/Program-O/Program-O/wiki/Helpers)
 
 Find a list of helpful files which you can use to speed up or enhance your chat bot development
 
@@ -16,8 +16,7 @@ It uses PHPDocumentor to generate the files.
 
 Why not help yourself and others by checking out the project and updating some phpDoc blocks!
 
-
-[Reporting Issues](https://github.com/Program-O/Program-O/wiki/Reporting-Issues)
+##[Reporting Issues](https://github.com/Program-O/Program-O/wiki/Reporting-Issues)
 
 This guide explains "best practices" regarding telling us what seems to be failing with your Program O installation. Following these guidelines helps us to help you find and correct any problems that you might be having.
 
