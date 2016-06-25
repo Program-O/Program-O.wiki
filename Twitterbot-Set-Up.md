@@ -14,8 +14,13 @@
 2.Click "Create New App"
 3.Follow the screenshots below to create your Twitter keys;
 
+## Check your app settings
 ![Step 1](https://s32.postimg.org/crbytl4l1/twitterbot_step1.jpg)
+
+## Callback and login permissions are NOT required
 ![Step 2](https://s32.postimg.org/5a2redf1x/twitterbot_step2.jpg)
+
+
 ![Step 3](https://s32.postimg.org/9kmh72qgl/twitterbot_step3.jpg)
 ![Step 4](https://s32.postimg.org/9kmh72qgl/twitterbot_step3.jpg)
 ![Step 5](https://s32.postimg.org/nfkrpjkvp/twitterbot_step4.jpg)
