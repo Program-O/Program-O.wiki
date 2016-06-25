@@ -7,16 +7,16 @@
 
 
 ### Set up your Twitter account
-1.Create a Twitter account for your chatbot at http://twitter.com
-2.Sign into your new chatbot Twitter account and follow the Twitter instructions to set up your account
-3.Set your profile, add a picture etc etc.
+1. Create a Twitter account for your chatbot at http://twitter.com
+2. Sign into your new chatbot Twitter account and follow the Twitter instructions to set up your account
+3. Set your profile, add a picture etc etc.
 
 
 
 ### Set up your Twitter application settings
-1.Goto https://apps.twitter.com/
-2.Click "Create New App"
-3.Follow the screenshots below to create your Twitter keys;
+1. Goto https://apps.twitter.com/
+2. Click "Create New App"
+3. Follow the screenshots below to create your Twitter keys;
 
 
 
@@ -27,22 +27,24 @@
 
 ### Callback and login permissions are NOT required
 ![Step 2](https://s32.postimg.org/5a2redf1x/twitterbot_step2.jpg)
-
+You do not need a callback or login permissions
 
 
 ### Create the access tokens
 ![Step 3](https://s32.postimg.org/9kmh72qgl/twitterbot_step3.jpg)
-
+Press create access tokens to generate your tokens
 
 
 
 ### Check the access level
 ![Step 4](https://s32.postimg.org/nfkrpjkvp/twitterbot_step4.jpg)
+Make sure the access level is set to read/write
 
 
 
 ### Set access level to read/write
 ![Step 5](https://s32.postimg.org/sn0swvv5f/twitterbot_step5.jpg)
+Change the level if needed to read/write
 
 
 
