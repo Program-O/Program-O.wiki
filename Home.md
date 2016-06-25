@@ -8,8 +8,8 @@ The most important Program O document you will ever read. Follow this simple gui
 ##[TwitterBot Set Up Guide](https://github.com/Program-O/Program-O/wiki/Twitterbot-Set-Up)
 
 If you are having trouble setting up the twitter bot make sure you have;
-1. Installed your chatbot. [Chatbot Installation Guide](https://github.com/Program-O/Program-O/wiki/Installation-Guide)
-2. Read the TwitterBot set up guide. [TwitterBot Set Up Guide](https://github.com/Program-O/Program-O/wiki/Twitterbot-Set-Up)
+* Installed your chatbot. [Chatbot Installation Guide](https://github.com/Program-O/Program-O/wiki/Installation-Guide)
+* Read the TwitterBot set up guide. [TwitterBot Set Up Guide](https://github.com/Program-O/Program-O/wiki/Twitterbot-Set-Up)
 
 
 ##[Helpers](https://github.com/Program-O/Program-O/wiki/Helpers)
