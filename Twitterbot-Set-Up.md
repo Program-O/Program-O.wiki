@@ -20,10 +20,14 @@
 ## Callback and login permissions are NOT required
 ![Step 2](https://s32.postimg.org/5a2redf1x/twitterbot_step2.jpg)
 
-
+## Create the access tokens
 ![Step 3](https://s32.postimg.org/9kmh72qgl/twitterbot_step3.jpg)
-![Step 4](https://s32.postimg.org/9kmh72qgl/twitterbot_step3.jpg)
-![Step 5](https://s32.postimg.org/nfkrpjkvp/twitterbot_step4.jpg)
+
+
+## Create the access tokens
+
+![Step 4](https://s32.postimg.org/nfkrpjkvp/twitterbot_step4.jpg)
+![Step 5](https://s32.postimg.org/sn0swvv5f/twitterbot_step5.jpg)
 
 4.Make a note of ...
 
