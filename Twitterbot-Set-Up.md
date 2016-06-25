@@ -20,31 +20,31 @@
 
 
 
-### Check your app settings
+### A. Check your app settings
 ![Step 1](https://s32.postimg.org/crbytl4l1/twitterbot_step1.jpg)
 
 
 
-### Callback and login permissions are NOT required
+### B. Callback and login permissions are NOT required
 ![Step 2](https://s32.postimg.org/5a2redf1x/twitterbot_step2.jpg)
-You do not need a callback or login permissions
+Note: You do not need a callback or login permissions
 
 
-### Create the access tokens
+### C. Create the access tokens
 ![Step 3](https://s32.postimg.org/9kmh72qgl/twitterbot_step3.jpg)
-Press create access tokens to generate your tokens
+note: Press 'create access tokens' to generate your tokens
 
 
 
-### Check the access level
+### D. Check the access level
 ![Step 4](https://s32.postimg.org/nfkrpjkvp/twitterbot_step4.jpg)
-Make sure the access level is set to read/write
+note: Make sure the access level is set to read/write
 
 
 
-### Set access level to read/write
+### E. Set access level to read/write
 ![Step 5](https://s32.postimg.org/sn0swvv5f/twitterbot_step5.jpg)
-Change the level if needed to read/write
+note: Change the level if needed to read/write
 
 
 
