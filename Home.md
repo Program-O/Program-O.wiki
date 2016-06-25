@@ -4,6 +4,14 @@ Welcome to the Program-O v2 wiki!
 
 The most important Program O document you will ever read. Follow this simple guide to ensure your chatbot is set up correctly. Reading this document will solve 99% of all problems. Ever. 
 
+
+##[TwitterBot Set Up Guide](https://github.com/Program-O/Program-O/wiki/Twitterbot-Set-Up)
+
+If you are having trouble setting up the twitter bot make sure you have;
+1. Installed your chatbot. [Chatbot Installation Guide](https://github.com/Program-O/Program-O/wiki/Installation-Guide)
+2. Read the TwitterBot set up guide. [TwitterBot Set Up Guide](https://github.com/Program-O/Program-O/wiki/Twitterbot-Set-Up)
+
+
 ##[Helpers](https://github.com/Program-O/Program-O/wiki/Helpers)
 
 Find a list of helpful files which you can use to speed up or enhance your chat bot development
