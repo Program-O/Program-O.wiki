@@ -28,4 +28,4 @@ Why not help yourself and others by checking out the project and updating some p
 
 This guide explains "best practices" regarding telling us what seems to be failing with your Program O installation. Following these guidelines helps us to help you find and correct any problems that you might be having.
 
-
+##[Using the Program O API](https://github.com/Program-O/Program-O/wiki/Using-the-Program-O-API)
