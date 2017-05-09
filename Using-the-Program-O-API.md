@@ -7,7 +7,7 @@ The API will accept HTTP requests of types GET or POST. The only allowed inputs 
 * convo_id (string) [optional]	- Alphanumeric string used to identify the user. If not provided, Program O will create an id and pass it back in the response.
 * bot_id (int) [optional]	- Numeric ID of the bot to use. If not provided, Program O will default to a bot ID of 1, which is generally the first chatbot created.
 * say (string) [required]	- The user's input.
-        `format` (string) [optional]	- The output format requested. Can be either 'html', 'json' or 'xml'. If not provided, Program O will use the format set in the chosen chatbot's default configuration settings.
+* `format` (string) [optional]	- The output format requested. Can be either 'html', 'json' or 'xml'. If not provided, Program O will use the format set in the chosen chatbot's default configuration settings.
 * name (string) [optional]	- If the name input is utilized, Program O will set it as a client property automatically, assigning the value as the user's proper name. This should usually only be done once, as otherwise it would just waste resources.
 * debug_mode (int) [optional]	- Manually sets the debug mode to the given value for the current volley only. Options are 0-3, listed below:
 
