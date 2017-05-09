@@ -4,18 +4,18 @@ The Program O API is relatively simple to use. The gateway for the API is in the
 
 The API will accept HTTP requests of types GET or POST. The only allowed inputs are listed below:
 
-* convo_id (string) [optional]	- Alphanumeric string used to identify the user. If not provided, Program O will create an id and pass it back in the response.
-* bot_id (int) [optional]	- Numeric ID of the bot to use. If not provided, Program O will default to a bot ID of 1, which is generally the first chatbot created.
-* say (string) [required]	- The user's input.
+* `convo_id` (string) [optional]	- Alphanumeric string used to identify the user. If not provided, Program O will create an id and pass it back in the response.
+* `bot_id` (int) [optional]	- Numeric ID of the bot to use. If not provided, Program O will default to a bot ID of 1, which is generally the first chatbot created.
+* `say` (string) [required]	- The user's input.
 * `format` (string) [optional]	- The output format requested. Can be either 'html', 'json' or 'xml'. If not provided, Program O will use the format set in the chosen chatbot's default configuration settings.
-* name (string) [optional]	- If the name input is utilized, Program O will set it as a client property automatically, assigning the value as the user's proper name. This should usually only be done once, as otherwise it would just waste resources.
-* debug_mode (int) [optional]	- Manually sets the debug mode to the given value for the current volley only. Options are 0-3, listed below:
+* `name` (string) [optional]	- If the name input is utilized, Program O will set it as a client property automatically, assigning the value as the user's proper name. This should usually only be done once, as otherwise it would just waste resources.
+* `debug_mode` (int) [optional]	- Manually sets the debug mode to the given value for the current volley only. Options are 0-3, listed below:
 
 	* 0:	Source code view (HTML format only) - places all debug information in an HTML block comment that can be viewed when "view source" is selected in the browser's menu.
 	* 1:	Log debug info to file. Stores the debug information in the debug folder using the conversation ID for the filename.
 	* 2:	Page view (HTML only) - Displays debug data directly on the page, held within a `<pre>` tag.
 	* 3:	Email debug information to the email address set in the configuration file. Not recommended, and will likely be removed as an option at some point.
-* debug_level (int)[optional]	- Manually set the debug level to the given value for the current volley only. Options are 0-4, listed below:
+* `debug_level` (int)[optional]	- Manually set the debug level to the given value for the current volley only. Options are 0-4, listed below:
 	* 0:	Show no debugging
 	* 1:	Show errors only
 	* 2:	General info and errors
