@@ -6,11 +6,13 @@
 
 Nothing is ever `perfect`; not even Program O, so it's inevitable that problems or errors will be discovered. When this happens, we are here to help you to resolve them, but in order for us to help you, we need you to help us. When trouble arises, We invite and encourage both botmasters and users alike to submit an issue, but when you do, we would appreciate it if you would follow the steps outlined below:
 
-1. Go to https://github.com/Program-O/Program-O/issues and look through the list of currently open issues to see if any of them match your current situation to see if this might help.
+1. (optional, but a great idea, and useful everywhere you might need support) Read through the FAQ at [http://www.catb.org/~esr/faqs/smart-questions.html](http://www.catb.org/~esr/faqs/smart-questions.html). The tone of the document is rude, snarky and more than a little belligerent, but it contains some _really_ useful information, and should be a "must read" for anyone seeking help from support forums.
 
-2. If you find nothing there, you are encouraged to also look through any closed issues to see if the problem you're having has already been reported and solved.
+2. Go to https://github.com/Program-O/Program-O/issues and look through the list of currently open issues to see if any of them match your current situation to see if this might help.
 
-3. If this hasn't helped yet, then please feel free to submit a new issue using the big, green "New Issue" button on the page linked above. When you do, however, it's strongly recommended that you provide the following information:
+3. If you find nothing there, you are encouraged to also look through any closed issues to see if the problem you're having has already been reported and solved.
+
+4. If this hasn't helped yet, then please feel free to submit a new issue using the big, green "New Issue" button on the page linked above. When you do, however, it's strongly recommended that you provide the following information:
 
 + A brief, informative description of the exact problem that you're having
 
