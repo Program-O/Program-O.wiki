@@ -27,7 +27,7 @@ If you are having trouble setting up the twitter bot make sure you have;
 
 Find a list of helpful files which you can use to speed up or enhance your chat bot development
 
-[Latest Documentation](http://documentation.program-o.com/latest/)
+<!-- [Latest Documentation](http://documentation.program-o.com/latest/) -->
 
 The Program O documentation is a bit rough round the edges.
 
